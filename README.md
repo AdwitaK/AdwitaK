@@ -1,11 +1,11 @@
 <img src="starry-night-banner.svg" alt="Animated Starry Night banner" width="100%">
 
-# Helloo! I'm Adwita ✦
+# Hey! I'm Adwita ✦
 
-**Software Engineering student @ McMaster University.** I work on computer vision, ML, and robotics, mostly the kind where the model has to run on real hardware and keep working.
+I'm a Software Engineering student at McMaster University with an interest in machine learning, computer vision, and AI. I like exploring new ideas, building things, and figuring out how to make them work in practice.
 
 ## ✦ About me
 
-- 👁️ Into computer vision, ML, and robotics
-- 🚁 On the Computer Vision subteam of McMaster's Aerial Drones and Robotics club, working on perception for our SUAS competition drone
-- ✍️ Co-lead editor at Ad Astra Magazine
+- Previously worked as an undergraduate researcher at McMaster, developing an autonomous vehicle digital twin and working across computer vision, system architecture, and navigation
+- Experience developing machine learning models and computer vision systems, as well as building software applications and automation tools
+- Currently working as an Editing Co-Lead for Ad Astra, McMaster's student-run, space-themed magazine
