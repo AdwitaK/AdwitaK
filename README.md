@@ -23,12 +23,7 @@ I'm a Software Engineering student at McMaster University with an interest in ma
 
 **Machine Learning & Computer Vision**
 
-<img src="assets/numpy.png" alt="NumPy" title="NumPy" width="48" />
-<img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch" title="PyTorch" />
-<img src="https://skillicons.dev/icons?i=sklearn" alt="scikit-learn" title="scikit-learn" />
-<img src="https://skillicons.dev/icons?i=opencv" alt="OpenCV" title="OpenCV" />
-<img src="assets/yolo.png" alt="YOLO" title="YOLO" width="48" />
-<img src="assets/jupyter.png" alt="Jupyter" title="Jupyter" width="48" />
+<p><img src="assets/numpy.png" alt="NumPy" title="NumPy" width="48" /> <img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch" title="PyTorch" /> <img src="https://skillicons.dev/icons?i=sklearn" alt="scikit-learn" title="scikit-learn" /> <img src="https://skillicons.dev/icons?i=opencv" alt="OpenCV" title="OpenCV" /> <img src="assets/yolo.png" alt="YOLO" title="YOLO" width="48" /> <img src="assets/jupyter.png" alt="Jupyter" title="Jupyter" width="48" /></p>
 
 **Tools & Technologies**
 
